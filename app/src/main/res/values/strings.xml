@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">ArtSpace</string>
+    <string name="oseniy_peyzash">Осенний пейзаж</string>
+    <string name="Shishkin">Иван Шишкин</string>
+    <string name="mona_lisa_title">Джоконда</string>
+    <string name="Leonardo">Леонардо да Винчи (1911)</string>
+    <string name="levitan_title">Вечерний звон</string>
+    <string name="Levitan">Исаак Ильич Левитан (1892)</string>
+    <string name="van_gog_title">Звездная ночь</string>
+    <string name="Vangog">Винсент Ван Гог (1889)</string>
+    <string name="naturmort">Натюрморт с цветами в вазе и раковинами</string>
+    <string name="Baltasar">Бальтазар ван дер Аст (1622)</string>
 </resources>
